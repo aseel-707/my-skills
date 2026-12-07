@@ -1,0 +1,121 @@
+{
+  "games": [
+    {
+      "id": "minecraft-java",
+      "name": "Minecraft: Java Edition",
+      "tier": 1,
+      "ports": [
+        { "port": 25565, "protocol": "TCP" }
+      ],
+      "notes": "Dedicated server uses 25565/TCP by default (Open to LAN uses a random ephemeral TCP port shown in chat). Leave server-ip= blank or set to 26.x.x.x."
+    },
+    {
+      "id": "minecraft-bedrock",
+      "name": "Minecraft: Bedrock Edition",
+      "tier": 1,
+      "ports": [
+        { "port": 19132, "protocol": "UDP" }
+      ],
+      "notes": "Bedrock Dedicated Server uses 19132/UDP (IPv4). Clients add server with 26.x.x.x and port 19132."
+    },
+    {
+      "id": "terraria",
+      "name": "Terraria",
+      "tier": 1,
+      "ports": [
+        { "port": 7777, "protocol": "TCP" }
+      ],
+      "notes": "Host via Host & Play or TerrariaServer.exe; clients join via Join via IP using 26.x.x.x:7777."
+    },
+    {
+      "id": "factorio",
+      "name": "Factorio",
+      "tier": 1,
+      "ports": [
+        { "port": 34197, "protocol": "UDP" }
+      ],
+      "notes": "Supports Direct IP (Connect to address -> 26.x.x.x:34197) and LAN discovery."
+    },
+    {
+      "id": "stardew-valley",
+      "name": "Stardew Valley",
+      "tier": 1,
+      "ports": [
+        { "port": 24642, "protocol": "UDP" }
+      ],
+      "notes": "Clients use Join LAN Game and enter Host 26.x.x.x."
+    },
+    {
+      "id": "valheim",
+      "name": "Valheim",
+      "tier": 2,
+      "ports": [
+        { "port": 2456, "protocol": "UDP" },
+        { "port": 2457, "protocol": "UDP" },
+        { "port": 2458, "protocol": "UDP" }
+      ],
+      "notes": "Direct IP join over Radmin requires running the official Valheim Dedicated Server (in-game hosting routes via Steam/Crossplay). Clients join 26.x.x.x:2456."
+    },
+    {
+      "id": "satisfactory",
+      "name": "Satisfactory",
+      "tier": 2,
+      "ports": [
+        { "port": 7777, "protocol": "UDP" },
+        { "port": 7777, "protocol": "TCP" },
+        { "port": 8888, "protocol": "TCP" }
+      ],
+      "notes": "Dedicated Server uses 7777/UDP+TCP (game/beacon) and 8888/TCP (Server Management API since Update 1.1). Clients connect via Server Manager to 26.x.x.x:7777."
+    },
+    {
+      "id": "palworld",
+      "name": "Palworld",
+      "tier": 2,
+      "ports": [
+        { "port": 8211, "protocol": "UDP" }
+      ],
+      "notes": "Dedicated Server uses 8211/UDP. Clients join via Connect to IP using 26.x.x.x:8211."
+    },
+    {
+      "id": "7-days-to-die",
+      "name": "7 Days to Die",
+      "tier": 1,
+      "ports": [
+        { "port": 26900, "protocol": "TCP" },
+        { "port": 26900, "protocol": "UDP" },
+        { "port": 26901, "protocol": "UDP" },
+        { "port": 26902, "protocol": "UDP" }
+      ],
+      "notes": "Supports Direct IP (Connect to IP -> 26.x.x.x:26900) for both in-game and Dedicated Server hosting."
+    },
+    {
+      "id": "source-engine",
+      "name": "Source Engine (L4D2 / GMod / HL2 / CS)",
+      "tier": 1,
+      "ports": [
+        { "port": 27015, "protocol": "UDP" },
+        { "port": 27015, "protocol": "TCP" }
+      ],
+      "notes": "Host uses 'sv_lan 0' (or 1) and 'map <name>'; clients use 'connect 26.x.x.x:27015'."
+    },
+    {
+      "id": "project-zomboid",
+      "name": "Project Zomboid",
+      "tier": 2,
+      "ports": [
+        { "port": 16261, "protocol": "UDP" },
+        { "port": 16262, "protocol": "UDP" }
+      ],
+      "notes": "Use Dedicated Server (or launch with -nosteam for LAN/Direct IP without Steam relay); clients join by IP 26.x.x.x:16261."
+    },
+    {
+      "id": "dont-starve-together",
+      "name": "Don't Starve Together",
+      "tier": 1,
+      "ports": [
+        { "port": 10999, "protocol": "UDP" }
+      ],
+      "notes": "Select 'LAN Only' in server settings (or run a LAN dedicated server bound to 26.x.x.x)."
+    }
+  ]
+}
